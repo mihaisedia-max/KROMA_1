@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>KROMA STUDIO</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg: #0b0b0b;
+      --fg: #ffffff;
+      --muted: #9a9a9a;
+      --accent: #ff3b3b; /* poți schimba cu orice culoare */
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: var(--bg);
+      color: var(--fg);
+      line-height: 1.2;
+      overflow-x: hidden;
+    }
+
+    a {
+      color: var(--fg);
+      text-decoration: none;
+    }
+
+    /* NAV */
+    nav {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      padding: 24px 40px;
+      display: flex;
+      justify-content: space-between;
+      z-index: 10;
+      mix-blend-mode: difference;
+    }
+
+    nav a {
+      margin-left: 24px;
+      font-size: 14px;
+      font-weight: 400;
+    }
+
+    /* HERO */
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 0 8vw;
+    }
+
+    .hero h1 {
+      font-size: clamp(64px, 14vw, 180px);
+      font-weight: 800;
+      letter-spacing: -0.04em;
+    }
+
+    .hero p {
+      margin-top: 24px;
+      font-size: 20px;
+      color: var(--muted);
+      max-width: 600px;
+    }
+
+    .hero .cta {
+      margin-top: 48px;
+      display: flex;
+      gap: 24px;
+      align-items: center;
+    }
+
+    .btn {
+      border: 1px solid var(--fg);
+      padding: 14px 28px;
+      font-size: 14px;
+      transition: all 0.2s ease;
+    }
+
+    .btn:hover {
+      background: var(--fg);
+      color: var(--bg);
+    }
+
+    .link {
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    /* SECTION */
+    section {
+      padding: 160px 8vw;
+    }
+
+    .statement {
+      font-size: clamp(32px, 6vw, 72px);
+      font-weight: 600;
+      max-width: 1100px;
+    }
+
+    /* WORK GRID */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 40px;
+      margin-top: 80px;
+    }
+
+    .card {
+      border-top: 1px solid #222;
+      padding-top: 24px;
+    }
+
+    .card h3 {
+      font-size: 20px;
+      font-weight: 600;
+    }
+
+    .card span {
+      display: block;
+      margin-top: 8px;
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    /* SERVICES */
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 40px;
+      margin-top: 60px;
+    }
+
+    .services div {
+      font-size: 18px;
+      border-left: 2px solid var(--accent);
+      padding-left: 16px;
+    }
+
+    /* CONTACT */
+    .contact {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+      max-width: 600px;
+    }
+
+    input, textarea {
+      background: transparent;
+      border: none;
+      border-bottom: 1px solid #333;
+      padding: 12px 0;
+      color: var(--fg);
+      font-size: 16px;
+    }
+
+    input:focus, textarea:focus {
+      outline: none;
+      border-color: var(--accent);
+    }
+
+    /* FOOTER */
+    footer {
+      padding: 60px 8vw;
+      font-size: 14px;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    /* FADE IN */
+    .fade {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: all 0.8s ease;
+    }
+
+    .fade.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+
+<body>
+
+  <nav>
+    <div>KROMA</div>
+    <div>
+      <a href="#work">Work</a>
+      <a href="#services">Services</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero fade">
+      <h1>KROMA<br/>STUDIO</h1>
+      <p>Creative production for brands that want to stand out.
+        Video · Audio · Motion · Social · Live
+      </p>
+      <div class="cta">
+        <a class="btn" href="#contact">Book a call</a>
+        <a class="link" href="#work">See work</a>
+      </div>
+    </section>
+
+    <!-- STATEMENT -->
+    <section class="fade">
+      <div class="statement">
+        We craft bold visual experiences at the intersection of design,
+        technology and storytelling.
+      </div>
+    </section>
+
+    <!-- WORK -->
+    <section id="work" class="fade">
+      <h2>Selected Work</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Brand Film</h3>
+          <span>Campaign / Video</span>
+        </div>
+        <div class="card">
+          <h3>Social Sprint</h3>
+          <span>Reels · Shorts · TikTok</span>
+        </div>
+        <div class="card">
+          <h3>Corporate Event</h3>
+          <span>Live · Audio · Aftermovie</span>
+        </div>
+        <div class="card">
+          <h3>Motion System</h3>
+          <span>Design · Animation</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services" class="fade">
+      <h2>What we do</h2>
+      <div class="services">
+        <div>Video Production</div>
+        <div>Audio & Live Events</div>
+        <div>Social Media Content</div>
+        <div>Motion & Visual Design</div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="fade">
+      <h2>Let’s talk</h2>
+      <div class="contact">
+        <input type="text" placeholder="Name" />
+        <input type="email" placeholder="Email" />
+        <textarea rows="3" placeholder="Tell us about your project"></textarea>
+        <a class="btn" href="#">Send request</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div>© KROMA STUDIO</div>
+    <div>Instagram · Vimeo · Behance</div>
+  </footer>
+
+  <script>
+    const faders = document.querySelectorAll('.fade');
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('show');
+        }
+      });
+    }, { threshold: 0.2 });
+
+    faders.forEach(el => observer.observe(el));
+  </script>
+
+</body>
+</html>
